@@ -1,0 +1,29 @@
+# Garmin Connect IQ Build Files
+bin/
+*.prg
+*.iq
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Documentation (excluded as requested)
+docs/
+
+# Node modules (if using any JS tooling)
+node_modules/
+
+# Temporary files
+*.tmp
+*.log
+
+# Build outputs
+build/
+.build/
