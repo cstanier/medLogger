@@ -14,9 +14,6 @@ bin/
 .DS_Store
 Thumbs.db
 
-# Documentation (excluded as requested)
-docs/
-
 # Node modules (if using any JS tooling)
 node_modules/
 
@@ -27,3 +24,10 @@ node_modules/
 # Build outputs
 build/
 .build/
+
+# Documentation - exclude large API docs but keep design docs
+docs/connect-iq-claude/
+docs/connect-iq-backup/
+docs/connect-iq-codex/
+docs/scraping/
+docs/scripts/
