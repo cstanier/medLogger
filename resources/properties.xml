@@ -1,0 +1,6 @@
+<properties>
+    <property id="medications" type="string">[]</property>
+    <property id="sync_url" type="string"></property>
+    <property id="auth_token" type="string"></property>
+    <property id="quick_log_enabled" type="boolean">true</property>
+</properties>
